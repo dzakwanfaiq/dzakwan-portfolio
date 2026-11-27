@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Dzakwan Faiq Nauval — Informatics Engineering Graduate specializing in Web Development, IT Support, Data Analysis, and Machine Learning." />
+  <meta name="theme-color" content="#2563eb" />
+  <title>Dzakwan Faiq Nauval Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page-bg" aria-hidden="true">
+    <span class="glow glow-one"></span>
+    <span class="glow glow-two"></span>
+    <span class="grid-lines"></span>
+  </div>
+
+  <!-- HEADER & NAVIGATION -->
+  <header class="site-header" id="top">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Dzakwan home">
+        <span class="brand-mark">DFN</span>
+        <span class="brand-name">Dzakwan Faiq Nauval<span>.</span></span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="nav-menu" id="nav-menu">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#credentials">Certifications</a>
+        <a class="nav-cta" href="#contact">Contact <span>↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="eyebrow"><span class="status-dot"></span> Informatics Engineering Graduate · Open to Opportunities</div>
+          <p class="hero-kicker">HELLO, I'M</p>
+          <h1>Dzakwan Faiq <span>Nauval.</span></h1>
+          <p class="hero-title">Informatics Engineering Graduate | Software Engineering and Machine Learning</p>
+          <p class="hero-description">
+            Informatics Engineering graduate from UIN Sunan Gunung Djati Bandung with hands-on experience building Laravel web applications, providing IT infrastructure support, and developing Python-based data analysis and computer vision models.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">Explore Projects <span>↓</span></a>
+            <a class="btn btn-outline" href="assets/cv/CV-Dzakwan-Faiq-Nauval.pdf" download="CV-Dzakwan-Faiq-Nauval.pdf">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                <polyline points="7 10 12 15 17 10"/>
+                <line x1="12" y1="15" x2="12" y2="3"/>
+              </svg>
+              Download CV
+            </a>
+            <a class="btn btn-secondary" href="#contact">Contact Me</a>
+          </div>
+
+          <div class="quick-facts">
+            <div><strong>3.71 / 4.00</strong><span>Cumulative GPA</span></div>
+            <div><strong>4 Internships</strong><span>&amp; Practical Roles</span></div>
+            <div><strong>Tangerang</strong><span>Indonesia</span></div>
+          </div>
+        </div>
+
+        <!-- HERO PORTRAIT CARD (MENGGANTIKAN KARTU KODE) -->
+        <div class="hero-visual reveal delay-1">
+          <div class="hero-portrait-card">
+            <div class="hero-portrait-img">
+              <img src="assets/images/profile.png" alt="Dzakwan Faiq Nauval" />
+            </div>
+            <div class="hero-portrait-footer">
+              <div class="portrait-identity">
+                <strong>Dzakwan Faiq Nauval</strong>
+                <span>B.Sc. Informatics Engineering · Tangerang, Indonesia</span>
+              </div>
+              <div class="portrait-tags">
+                <span>Laravel &amp; MySQL</span>
+                <span>IT Support</span>
+                <span>Python &amp; ML</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TECH STRIP -->
+    <section class="marquee-section" aria-label="Core technologies">
+      <div class="marquee-track">
+        <span>Laravel</span><b>•</b><span>PHP</span><b>•</b><span>MySQL</span><b>•</b><span>Python</span><b>•</b><span>TensorFlow</span><b>•</b><span>Streamlit</span><b>•</b><span>IT Support</span><b>•</b><span>Linux</span><b>•</b><span>Git &amp; GitHub</span><b>•</b>
+        <span>Laravel</span><b>•</b><span>PHP</span><b>•</b><span>MySQL</span><b>•</b><span>Python</span><b>•</b><span>TensorFlow</span><b>•</b><span>Streamlit</span><b>•</b><span>IT Support</span><b>•</b><span>Linux</span><b>•</b><span>Git &amp; GitHub</span><b>•</b>
+      </div>
+    </section>
+
+    <!-- ABOUT ME -->
+    <section class="section about-section" id="about">
+      <div class="container">
+        <div class="about-layout-clean">
+          <div class="about-content reveal">
+            <span class="section-label">About Me</span>
+            <h2>Solving operational and technical problems with <span>practical solutions.</span></h2>
+
+            <p>
+              I am an Informatics Engineering graduate from Universitas Islam Negeri Sunan Gunung Djati Bandung (GPA 3.71/4.00) with practical experience spanning web application development, IT operational support, production data administration, and applied machine learning.
+            </p>
+
+            <p>
+              Through internships and project work, I have built end-to-end CRUD inventory systems using Laravel and MySQL, resolved hardware, software, and network issues in manufacturing environments, and developed computer vision and data analysis workflows in Python. I adapt quickly to new tools and enjoy collaborating across technical and operational teams.
+            </p>
+          </div>
+
+          <div class="about-details reveal delay-1">
+            <div class="about-detail">
+              <span>Education</span>
+              <strong>B.Sc. in Informatics Engineering</strong>
+              <small>UIN Sunan Gunung Djati Bandung</small>
+            </div>
+            <div class="about-detail">
+              <span>Core Domains</span>
+              <strong>Web Dev · IT Support · Data &amp; ML</strong>
+              <small>Laravel, MySQL, Python, Networking</small>
+            </div>
+            <div class="about-detail">
+              <span>Work Approach</span>
+              <strong>Structured &amp; Analytical</strong>
+              <small>Focused on usability &amp; clean documentation</small>
+            </div>
+            <div class="about-detail">
+              <span>Availability</span>
+              <strong>Open for Opportunities</strong>
+              <small>Full-Time and Project Opportunities</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section section-muted" id="experience">
+      <div class="container">
+        <div class="section-intro reveal">
+          <span class="section-label">Experience</span>
+          <h2>Practical experience across <span>development, IT &amp; operations.</span></h2>
+          <p>Hands-on roles in software engineering, technical support, and data operations.</p>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-date">Jun 2026 — Jul 2026</div>
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <h3>Full Stack Developer Intern</h3>
+                <p class="company">CV. Berdikari Nusantara · Bandung</p>
+              </div>
+              <ul class="timeline-bullets">
+                <li>Designed and built a web-based inventory management system using <strong>Laravel, PHP, and MySQL</strong> to centralize product, supplier, and stock records.</li>
+                <li>Implemented relational database schemas, incoming/outgoing transaction workflows, role-based transaction approvals, and stock reporting features.</li>
+                <li>Streamlined inventory tracking and reduced reliance on manual stock logs for daily operational monitoring.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-date">Mar 2026 — May 2026</div>
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <h3>Data Entry Freelancer</h3>
+                <p class="company">Pusat Lifting · Jakarta</p>
+              </div>
+              <ul class="timeline-bullets">
+                <li>Inputted, updated, and verified operational and product records across spreadsheets and digital databases with high attention to accuracy.</li>
+                <li>Structured and cleaned administrative datasets to support daily reporting and smooth internal document workflows.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-date">Jan 2026 — Feb 2026</div>
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <h3>IT Support Intern</h3>
+                <p class="company">PT. Lucky Indah Keramik · Tangerang</p>
+              </div>
+              <ul class="timeline-bullets">
+                <li>Diagnosed and resolved hardware, OS, software, and peripheral/printer issues for daily office and operational users.</li>
+                <li>Assisted with local network troubleshooting, workstation setup, software installation, and preventive maintenance documentation.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-date">Jan 2025 — Feb 2025</div>
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <h3>PPIC Intern (Production Planning &amp; Inventory Control)</h3>
+                <p class="company">PT. Lucky Indah Keramik · Tangerang</p>
+              </div>
+              <ul class="timeline-bullets">
+                <li>Monitored daily production output and maintained structured production records using Microsoft Excel.</li>
+                <li>Identified variances between planned targets and actual manufacturing output to assist operational evaluation.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+<!-- PROJECTS -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-intro project-intro reveal">
+          <div>
+            <span class="section-label">Selected Projects</span>
+            <h2>Evidence of <span>technical execution.</span></h2>
+          </div>
+          <p>Click any project to inspect the problem statement, architecture, my contribution, and technical implementation.</p>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card reveal">
+            <div class="project-visual visual-web">
+              <span class="project-number">01</span>
+              <img src="assets/projects/berdikari.jpeg" alt="Web-Based Inventory Management System" />
+              <div class="visual-badge">Laravel · MySQL · CRUD</div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">Web Development · 2026</div>
+              <h3>Web-Based Inventory Management System</h3>
+              <p>
+                Full-stack inventory system built during internship to manage products, suppliers, stock movements, approval workflows, and reporting.
+              </p>
+              <div class="tags">
+                <span>Laravel</span>
+                <span>PHP</span>
+                <span>MySQL</span>
+                <span>JavaScript</span>
+                <span>Tailwind CSS</span>
+              </div>
+              <div class="project-actions">
+                <button type="button" class="btn-card-action open-project-modal" data-project="inventory">
+                  View Case Study <span>↗</span>
+                </button>
+                <a href="https://github.com/dzakwanfaiq" target="_blank" rel="noopener noreferrer" class="project-ext-link" aria-label="GitHub Profile">
+                  GitHub ↗
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal delay-1">
+            <div class="project-visual visual-ai">
+              <span class="project-number">02</span>
+              <img src="assets/projects/flow.jpeg" alt="Ceramic Surface Defect Classification Architecture" />
+              <div class="ai-label">TensorFlow · EfficientNet-B0</div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">Computer Vision · 2026</div>
+              <h3>Ceramic Surface Defect Classification</h3>
+              <p>
+                Deep learning image classification pipeline using EfficientNet-B0 and Streamlit to detect Normal, Pinhole, and Crack defects on ceramic surfaces.
+              </p>
+              <div class="tags">
+                <span>Python</span>
+                <span>TensorFlow</span>
+                <span>EfficientNet-B0</span>
+                <span>Streamlit</span>
+              </div>
+              <div class="project-actions">
+                <button type="button" class="btn-card-action open-project-modal" data-project="ceramic">
+                  View Case Study <span>↗</span>
+                </button>
+                <a href="https://github.com/dzakwanfaiq" target="_blank" rel="noopener noreferrer" class="project-ext-link" aria-label="GitHub Profile">
+                  GitHub ↗
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-visual visual-data">
+              <span class="project-number">03</span>
+              <img src="assets/projects/dashboardspotify.jpeg" alt="Spotify Data Analysis Popularity Prediction Dashboard" />
+              <div class="visual-badge">Python · ML · Streamlit</div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">Data Analysis &amp; ML</div>
+              <h3>Spotify Data Analysis &amp; Popularity Prediction Dashboard</h3>
+              <p>
+                Interactive analytics and machine learning dashboard exploring audio features and predicting track popularity scores using Python and Streamlit.
+              </p>
+              <div class="tags">
+                <span>Python</span>
+                <span>Pandas</span>
+                <span>Scikit-Learn</span>
+                <span>Streamlit</span>
+              </div>
+              <div class="project-actions">
+                <button type="button" class="btn-card-action open-project-modal" data-project="spotify">
+                  View Case Study <span>↗</span>
+                </button>
+                <a href="https://github.com/dzakwanfaiq" target="_blank" rel="noopener noreferrer" class="project-ext-link" aria-label="GitHub Profile">
+                  GitHub ↗
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal delay-1">
+            <div class="project-visual visual-research">
+              <span class="project-number">04</span>
+              <img src="assets/projects/publikasi.png" alt="Visualization of the Content of Surah Al-Fil Using Marker-Based Augmented Reality" />
+            </div>
+            <div class="project-body">
+              <div class="project-meta">Academic Research &amp; Publication</div>
+              <h3>Visualization of Surah Al-Fil Using Marker-Based AR</h3>
+              <p>
+                Marker-based Augmented Reality application developed to visualize historical and educational narratives of Surah Al-Fil interactively.
+              </p>
+              <div class="tags">
+                <span>Augmented Reality</span>
+                <span>3D Visualization</span>
+                <span>Research</span>
+              </div>
+              <div class="project-actions">
+                <button type="button" class="btn-card-action open-project-modal" data-project="ar">
+                  View Case Study <span>↗</span>
+                </button>
+                <a href="https://arxiv.org/abs/2512.17895" target="_blank" rel="noopener noreferrer" class="project-ext-link">
+                  arXiv Paper ↗
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <!-- SKILLS -->
+    <section class="section section-muted" id="skills">
+      <div class="container">
+        <div class="section-intro reveal">
+          <span class="section-label">Technical Skills</span>
+          <h2>Capabilities grounded in <span>real projects &amp; internships.</span></h2>
+          <p>Organized by domain and linked to practical implementation rather than arbitrary ratings.</p>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card reveal">
+            <div class="skill-card-top">
+              <span class="skill-number">01</span>
+              <span class="skill-icon">&lt;/&gt;</span>
+            </div>
+            <h3>Programming Languages</h3>
+            <p>Used for backend logic, data processing scripts, academic coursework, and algorithmic problem solving.</p>
+            <div class="skill-tags">
+              <span>PHP</span>
+              <span>Python</span>
+              <span>JavaScript</span>
+              <span>SQL</span>
+              <span>Java</span>
+              <span>HTML5 &amp; CSS3</span>
+            </div>
+          </div>
+
+          <div class="skill-card reveal delay-1">
+            <div class="skill-card-top">
+              <span class="skill-number">02</span>
+              <span class="skill-icon">⌘</span>
+            </div>
+            <h3>Web Development</h3>
+            <p>Applied in building the Inventory Management System with authentication, approvals, and responsive UI.</p>
+            <div class="skill-tags">
+              <span>Laravel</span>
+              <span>MVC Architecture</span>
+              <span>CRUD Operations</span>
+              <span>RESTful Routing</span>
+              <span>Tailwind CSS</span>
+              <span>Blade Templating</span>
+            </div>
+          </div>
+
+          <div class="skill-card reveal delay-2">
+            <div class="skill-card-top">
+              <span class="skill-number">03</span>
+              <span class="skill-icon">⊞</span>
+            </div>
+            <h3>Database Management</h3>
+            <p>Certified by Oracle Academy and applied in designing normalized relational tables for inventory tracking.</p>
+            <div class="skill-tags">
+              <span>MySQL</span>
+              <span>Relational Database Design</span>
+              <span>ERD Modeling</span>
+              <span>SQL Querying</span>
+              <span>Data Normalization</span>
+            </div>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-card-top">
+              <span class="skill-number">04</span>
+              <span class="skill-icon">◈</span>
+            </div>
+            <h3>Data Analysis &amp; Machine Learning</h3>
+            <p>Demonstrated in Ceramic Defect Classification (EfficientNet-B0) and Spotify Popularity Prediction.</p>
+            <div class="skill-tags">
+              <span>Data Preprocessing</span>
+              <span>Exploratory Data Analysis</span>
+              <span>TensorFlow</span>
+              <span>EfficientNet-B0</span>
+              <span>Model Evaluation</span>
+              <span>Streamlit</span>
+            </div>
+          </div>
+
+          <div class="skill-card reveal delay-1">
+            <div class="skill-card-top">
+              <span class="skill-number">05</span>
+              <span class="skill-icon">⚙</span>
+            </div>
+            <h3>IT Support &amp; Infrastructure</h3>
+            <p>Practiced during IT Support internship at PT. Lucky Indah Keramik and backed by Cisco CCNA &amp; Linux training.</p>
+            <div class="skill-tags">
+              <span>Hardware &amp; OS Troubleshooting</span>
+              <span>Network Configuration</span>
+              <span>Printer &amp; Peripheral Setup</span>
+              <span>Linux Essentials</span>
+              <span>Preventive Maintenance</span>
+            </div>
+          </div>
+
+          <div class="skill-card reveal delay-2">
+            <div class="skill-card-top">
+              <span class="skill-number">06</span>
+              <span class="skill-icon">✦</span>
+            </div>
+            <h3>Tools &amp; Productivity</h3>
+            <p>Daily development, version control, documentation, and certified Microsoft Excel data reporting tools.</p>
+            <div class="skill-tags">
+              <span>Git &amp; GitHub</span>
+              <span>VS Code</span>
+              <span>Google Colab</span>
+              <span>XAMPP / Laragon</span>
+              <span>Microsoft Excel (MOS Certified)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="section" id="education">
+      <div class="container education-card reveal">
+        <div class="education-icon">EDU</div>
+
+        <div class="education-content">
+          <span class="section-label">Education</span>
+          <h2>Universitas Islam Negeri <span>Sunan Gunung Djati Bandung</span></h2>
+          <p class="edu-degree">Bachelor of Informatics Engineering · Sep 2022 — Aug 2026</p>
+          <p class="edu-courses">
+            Relevant Coursework &amp; Focus: Software Engineering, Database Systems, Computer Networks, Machine Learning, Computer Vision, and Augmented Reality.
+          </p>
+
+          <div class="education-scholarship">
+            <span class="scholarship-icon">✦</span>
+            <div>
+              <span>Scholarship Recipient</span>
+              <strong>Yayasan Harapan Cerah</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="education-score">
+          <strong>3.71</strong>
+          <span>/ 4.00 GPA</span>
+          <div class="cumlaude-badge">Cum Laude</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CERTIFICATIONS -->
+    <section class="section section-muted credentials-section" id="credentials">
+      <div class="container">
+        <div class="section-intro reveal">
+          <span class="section-label">Credentials</span>
+          <h2>Certifications &amp; <span>Verified Training.</span></h2>
+          <p>Industry-recognized certifications in networking, relational databases, Linux administration, programming, and data spreadsheets. Click any certificate to inspect.</p>
+        </div>
+
+        <div class="certification-grid">
+          <article class="certificate-card reveal" data-cert-title="CCNA: Introduction to Networks" data-cert-org="Cisco Networking Academy · Jan 2025" data-cert-img="assets/certificates/ccna.jpg">
+            <div class="certificate-image">
+              <img src="assets/certificates/ccna.jpg" alt="CCNA Introduction to Networks Certificate" />
+            </div>
+            <div class="certificate-body">
+              <div class="certificate-top">
+                <span class="certificate-provider">Cisco Networking Academy</span>
+                <span class="certificate-date">Jan 2025</span>
+              </div>
+              <h3>CCNA: Introduction to Networks</h3>
+              <p>Network fundamentals, IP addressing, Ethernet switching, and basic router/switch configuration.</p>
+              <div class="certificate-footer">
+                <span class="cert-tag">Networking</span>
+                <button type="button" class="cert-preview-btn">Inspect ↗</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="certificate-card reveal delay-1" data-cert-title="Database Programming with SQL" data-cert-org="Oracle Academy · Oct 2024" data-cert-img="assets/certificates/oracle-sql.jpg">
+            <div class="certificate-image">
+              <img src="assets/certificates/oracle-sql.jpg" alt="Database Programming with SQL Certificate" />
+            </div>
+            <div class="certificate-body">
+              <div class="certificate-top">
+                <span class="certificate-provider">Oracle Academy</span>
+                <span class="certificate-date">Oct 2024</span>
+              </div>
+              <h3>Database Programming with SQL</h3>
+              <p>Relational querying, joins, subqueries, data manipulation (DML), and schema definition (DDL).</p>
+              <div class="certificate-footer">
+                <span class="cert-tag">SQL &amp; Database</span>
+                <button type="button" class="cert-preview-btn">Inspect ↗</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="certificate-card reveal delay-2" data-cert-title="Microsoft Office Specialist: Excel" data-cert-org="PTIP UIN Sunan Gunung Djati Bandung · Sep 2024" data-cert-img="assets/certificates/excel.jpg">
+            <div class="certificate-image">
+              <img src="assets/certificates/excel.jpg" alt="Microsoft Office Specialist Excel Certificate" />
+            </div>
+            <div class="certificate-body">
+              <div class="certificate-top">
+                <span class="certificate-provider">Microsoft Office Specialist</span>
+                <span class="certificate-date">Sep 2024</span>
+              </div>
+              <h3>Microsoft Office Specialist: Excel</h3>
+              <p>Spreadsheet modeling, lookup formulas, data validation, pivot summaries, and structured reporting.</p>
+              <div class="certificate-footer">
+                <span class="cert-tag">Data &amp; Office</span>
+                <button type="button" class="cert-preview-btn">Inspect ↗</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="certificate-card reveal" data-cert-title="Database Design" data-cert-org="Oracle Academy · Sep 2024" data-cert-img="assets/certificates/database-design.jpg">
+            <div class="certificate-image">
+              <img src="assets/certificates/database-design.jpg" alt="Database Design Certificate" />
+            </div>
+            <div class="certificate-body">
+              <div class="certificate-top">
+                <span class="certificate-provider">Oracle Academy</span>
+                <span class="certificate-date">Sep 2024</span>
+              </div>
+              <h3>Database Design</h3>
+              <p>Entity-Relationship Modeling (ERD), normalization rules, primary/foreign keys, and relational mapping.</p>
+              <div class="certificate-footer">
+                <span class="cert-tag">System Architecture</span>
+                <button type="button" class="cert-preview-btn">Inspect ↗</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="certificate-card reveal delay-1" data-cert-title="NDG Linux Essentials" data-cert-org="Cisco Networking Academy · Jul 2024" data-cert-img="assets/certificates/linux.jpg">
+            <div class="certificate-image">
+              <img src="assets/certificates/linux.jpg" alt="NDG Linux Essentials Certificate" />
+            </div>
+            <div class="certificate-body">
+              <div class="certificate-top">
+                <span class="certificate-provider">Cisco Networking Academy</span>
+                <span class="certificate-date">Jul 2024</span>
+              </div>
+              <h3>NDG Linux Essentials</h3>
+              <p>Linux command-line operations, file permissions, user management, and open-source OS fundamentals.</p>
+              <div class="certificate-footer">
+                <span class="cert-tag">Operating Systems</span>
+                <button type="button" class="cert-preview-btn">Inspect ↗</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="certificate-card reveal delay-2" data-cert-title="Memulai Pemrograman Dengan Java" data-cert-org="Dicoding Indonesia · May 2024" data-cert-img="assets/certificates/dicoding.jpeg">
+            <div class="certificate-image">
+              <img src="assets/certificates/dicoding.jpeg" alt="Memulai Pemrograman Dengan Java Certificate" />
+            </div>
+            <div class="certificate-body">
+              <div class="certificate-top">
+                <span class="certificate-provider">Dicoding Indonesia</span>
+                <span class="certificate-date">May 2024</span>
+              </div>
+              <h3>Memulai Pemrograman Dengan Java</h3>
+              <p>Object-oriented programming fundamentals, control structures, collections, and Java syntax.</p>
+              <div class="certificate-footer">
+                <span class="cert-tag">Programming</span>
+                <button type="button" class="cert-preview-btn">Inspect ↗</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact-section" id="contact">
+      <div class="container contact-card reveal">
+        <div class="contact-content">
+          <span class="section-label">Contact &amp; Recruitment</span>
+          <h2>Ready to contribute to <span>your team.</span></h2>
+          <p>
+            Available for internship programs (MagangHub) and entry-level opportunities in Web Development, IT Support, or Data &amp; Machine Learning. Feel free to reach out or download my curriculum vitae.
+          </p>
+
+          <div class="contact-cta-group">
+            <a href="mailto:dzakwnnfaiqn@gmail.com?subject=Internship%20%2F%20Entry-Level%20Opportunity%20-%20Dzakwan%20Faiq%20Nauval" class="btn btn-primary">
+              Send Email <span>↗</span>
+            </a>
+            <a href="assets/cv/CV-Dzakwan-Faiq-Nauval.pdf" download="CV-Dzakwan-Faiq-Nauval.pdf" class="btn btn-dark-outline">
+              Download CV (PDF) <span>↓</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-links">
+          <a href="mailto:dzakwnnfaiqn@gmail.com" class="contact-link">
+            <div class="contact-icon email-icon">
+              <svg viewBox="0 0 24 24">
+                <path d="M4 5h16c1.1 0 2 .9 2 2v10c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V7c0-1.1.9-2 2-2Z"/>
+                <path d="m4 7 8 6 8-6"/>
+              </svg>
+            </div>
+            <div class="contact-info">
+              <span>Email</span>
+              <strong>dzakwnnfaiqn@gmail.com</strong>
+            </div>
+          </a>
+
+          <a href="https://www.linkedin.com/in/dzakwanfaiqnauval" target="_blank" rel="noopener noreferrer" class="contact-link">
+            <div class="contact-icon linkedin-icon">
+              <svg viewBox="0 0 24 24">
+                <path d="M6.5 8.5H3V21h3.5V8.5Z"/>
+                <path d="M4.75 3A2.05 2.05 0 1 0 4.75 7.1 2.05 2.05 0 0 0 4.75 3Z"/>
+                <path d="M14 8.5h-3.5V21H14v-6.2c0-1.65.3-3.25 2.35-3.25 2.02 0 2.05 1.9 2.05 3.36V21H22v-6.8c0-3.34-.72-5.9-4.65-5.9-1.9 0-3.17 1.05-3.35 2.05V8.5Z"/>
+              </svg>
+            </div>
+            <div class="contact-info">
+              <span>LinkedIn</span>
+              <strong>linkedin.com/in/dzakwanfaiqnauval</strong>
+            </div>
+          </a>
+
+          <a href="https://github.com/dzakwanfaiq" target="_blank" rel="noopener noreferrer" class="contact-link">
+            <div class="contact-icon github-icon">
+              <svg viewBox="0 0 24 24">
+                <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .96-.31 3.15 1.18a10.9 10.9 0 0 1 5.74 0c2.19-1.49 3.15-1.18 3.15-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.8-.01 3.18 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/>
+              </svg>
+            </div>
+            <div class="contact-info">
+              <span>GitHub</span>
+              <strong>github.com/dzakwanfaiq</strong>
+            </div>
+          </a>
+
+          <a href="https://wa.me/6281513613609" target="_blank" rel="noopener noreferrer" class="contact-link">
+            <div class="contact-icon whatsapp-icon">
+              <svg viewBox="0 0 24 24">
+                <path d="M20.5 3.5A11.9 11.9 0 0 0 12.05 0C5.48 0 .13 5.35.13 11.92c0 2.1.55 4.15 1.59 5.95L.03 24l6.28-1.65a11.9 11.9 0 0 0 5.74 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.19-1.24-6.18-3.48-8.4Z"/>
+                <path d="M8.5 6.7c-.28-.62-.58-.64-.85-.65h-.72c-.25 0-.65.1-.99.5-.34.4-1.3 1.27-1.3 3.1s1.33 3.6 1.52 3.85c.19.25 2.57 4.12 6.32 5.6 3.12 1.23 3.76.99 4.44.93.68-.06 2.2-.9 2.51-1.77.31-.87.31-1.61.22-1.77-.09-.16-.34-.25-.72-.44-.37-.19-2.2-1.08-2.54-1.21-.34-.12-.59-.19-.84.19-.25.37-.96 1.21-1.18 1.46-.22.25-.43.28-.8.09-.37-.19-1.57-.58-2.99-1.85-1.11-.99-1.86-2.21-2.08-2.58-.22-.37-.02-.57.17-.76.17-.17.37-.43.56-.65.19-.22.25-.37.37-.62.12-.25.06-.47-.03-.66-.09-.19-.82-2.02-1.11-2.76Z"/>
+              </svg>
+            </div>
+            <div class="contact-info">
+              <span>WhatsApp</span>
+              <strong>+62 815-1361-3609</strong>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© <span id="year"></span> Dzakwan Faiq Nauval. All rights reserved.</span>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- PROJECT CASE STUDY MODAL -->
+  <div class="modal-backdrop" id="project-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-project-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="section-label" id="modal-project-category">Project Category</span>
+          <h3 id="modal-project-title">Project Title</h3>
+        </div>
+        <button type="button" class="modal-close" id="close-project-modal" aria-label="Close modal">✕</button>
+      </div>
+      <div class="modal-body" id="modal-project-body"></div>
+    </div>
+  </div>
+
+  <!-- CERTIFICATE PREVIEW MODAL -->
+  <div class="modal-backdrop" id="cert-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-cert-title">
+    <div class="modal-dialog modal-dialog-sm">
+      <div class="modal-header">
+        <div>
+          <span class="section-label" id="modal-cert-org">Issuer</span>
+          <h3 id="modal-cert-title">Certificate Title</h3>
+        </div>
+        <button type="button" class="modal-close" id="close-cert-modal" aria-label="Close certificate preview">✕</button>
+      </div>
+      <div class="modal-body cert-modal-body">
+        <img id="modal-cert-img" src="" alt="Certificate Preview" />
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
